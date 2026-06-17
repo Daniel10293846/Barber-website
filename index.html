@@ -4,19 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Crown Barber | Premium Barbershop London</title>
-    <meta name="description" 
-          content="London's premier barbershop. Expert cuts, 
-                   beard trims & hot towel shaves. Book online today.">
+    <meta name="description" content="London's premier barbershop. Expert cuts, beard trims & hot towel shaves. Book online today.">
+    
+    <!-- Google Fonts（一行，不能断行）-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?
-                family=Bebas+Neue&
-                family=Inter:wght@300;400;500;600&
-                family=Playfair+Display:wght@400;700&
-                display=swap" 
-          rel="stylesheet">
-    <link rel="stylesheet" 
-          href="https://cdnjs.cloudflare.com/ajax/libs/
-                font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome（一行，不能断行）-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -105,10 +101,11 @@
         </div>
         <div class="hero-image">
             <div class="image-frame">
-                <div class="image-placeholder hero-img">
-                    <i class="fas fa-cut"></i>
-                    <p>Hero Barber Photo</p>
-                </div>
+                <!-- Hero 大图 — 直接用在线链接 -->
+                <img 
+                    src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800" 
+                    alt="Barber at work"
+                    class="hero-photo">
                 <div class="frame-decoration top-left"></div>
                 <div class="frame-decoration bottom-right"></div>
             </div>
@@ -266,9 +263,11 @@
 
                 <div class="barber-card">
                     <div class="barber-image">
-                        <div class="image-placeholder barber-img">
-                            <i class="fas fa-user"></i>
-                        </div>
+                        <!-- 理发师1 -->
+                        <img 
+                            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400" 
+                            alt="Marcus Johnson"
+                            class="barber-photo">
                         <div class="barber-socials">
                             <a href="#" aria-label="Instagram">
                                 <i class="fab fa-instagram"></i>
@@ -292,9 +291,11 @@
 
                 <div class="barber-card">
                     <div class="barber-image">
-                        <div class="image-placeholder barber-img">
-                            <i class="fas fa-user"></i>
-                        </div>
+                        <!-- 理发师2 -->
+                        <img 
+                            src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400" 
+                            alt="Danny Chen"
+                            class="barber-photo">
                         <div class="barber-socials">
                             <a href="#" aria-label="Instagram">
                                 <i class="fab fa-instagram"></i>
@@ -318,9 +319,11 @@
 
                 <div class="barber-card">
                     <div class="barber-image">
-                        <div class="image-placeholder barber-img">
-                            <i class="fas fa-user"></i>
-                        </div>
+                        <!-- 理发师3 -->
+                        <img 
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" 
+                            alt="Amir Hassan"
+                            class="barber-photo">
                         <div class="barber-socials">
                             <a href="#" aria-label="Instagram">
                                 <i class="fab fa-instagram"></i>
@@ -402,18 +405,20 @@
                                     <i class="fas fa-user"></i>
                                     Full Name
                                 </label>
-                                <input type="text" 
-                                       placeholder="John Smith" 
-                                       required>
+                                <input type="text"
+                                    name="Full Name"
+                                    placeholder="John Smith"
+                                    required>
                             </div>
                             <div class="form-group">
                                 <label>
                                     <i class="fas fa-phone"></i>
                                     Phone Number
                                 </label>
-                                <input type="tel" 
-                                       placeholder="+44 7700 000000" 
-                                       required>
+                                <input type="tel"
+                                    name="Phone Number"
+                                    placeholder="+44 7700 000000"
+                                    required>
                             </div>
                         </div>
 
@@ -422,7 +427,7 @@
                                 <i class="fas fa-cut"></i>
                                 Service
                             </label>
-                            <select required>
+                            <select name="Service" required>
                                 <option value="">Select a service</option>
                                 <option>Classic Cut — £25</option>
                                 <option>Beard Trim & Shape — £15</option>
@@ -438,7 +443,7 @@
                                 <i class="fas fa-user-tie"></i>
                                 Preferred Barber
                             </label>
-                            <select>
+                            <select name="Preferred Barber">
                                 <option value="">No preference</option>
                                 <option>Marcus Johnson</option>
                                 <option>Danny Chen</option>
@@ -452,16 +457,17 @@
                                     <i class="fas fa-calendar"></i>
                                     Date
                                 </label>
-                                <input type="date" 
-                                       id="bookDate" 
-                                       required>
+                                <input type="date"
+                                    name="Date"
+                                    id="bookDate"
+                                    required>
                             </div>
                             <div class="form-group">
                                 <label>
                                     <i class="fas fa-clock"></i>
                                     Time
                                 </label>
-                                <select required>
+                                <select name="Time" required>
                                     <option value="">Select time</option>
                                     <option>09:00</option>
                                     <option>09:30</option>
